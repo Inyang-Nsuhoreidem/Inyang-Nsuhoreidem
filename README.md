@@ -23,11 +23,11 @@ I’m especially interested in learning how data can support inform decision mak
 ## Skills
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Excel-Learning-green?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Python-Learning-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-Learning-orange?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power%20BI-Learning-yellow?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Communication%20Skills-Developing-purple?style=for-the-badge" alt="Communication Skills" />
+  <img src="https://img.shields.io/badge/Excel-green?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-orange?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-yellow?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Communication%20Skills-purple?style=for-the-badge" alt="Communication Skills" />
   <img src="https://img.shields.io/badge/Storytelling%20with%20Data-Developing-red?style=for-the-badge" alt="Storytelling with Data" />
 </p>
 
